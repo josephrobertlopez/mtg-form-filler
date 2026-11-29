@@ -1,5 +1,9 @@
 # MTG Workflow with Simple Async State Saving
 
+> **Status:** Finished prototype from 2025.
+>
+> **Family:** Talks and demos
+
 A clean, minimal implementation of an AI-driven agentic workflow using **LangGraph** and **Playwright**, with automatic **per-node state saving**. Designed for browser automation and debugging through JSON state snapshots.
 
 ## ✨ Features
